@@ -1,0 +1,20 @@
+{
+  "id": "theme-quiet",
+  "name": "Quiet theme",
+  "version": "1.0.0",
+  "minAtomdVersion": "1.7.0",
+  "description": "Quiet: no frames at all, the page fills the window edge to edge.",
+  "author": "atomd",
+  "api": 1,
+  "contributes": {
+    "themes": [
+      {
+        "id": "quiet",
+        "name": "Quiet",
+        "path": "themes/quiet.json"
+      }
+    ]
+  },
+  "icon": "icon.svg",
+  "repo": "ryzencool/atomd-theme-quiet"
+}
