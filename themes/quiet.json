@@ -17,7 +17,7 @@
       "page-inset": "0px",
       "page-radius": "0px",
       "pane-gap": "0px",
-      "pane-radius": "0px",
+      "pane-radius": "10px",
       "pane-edge": "transparent",
       "page-edge": "transparent",
       "shadow-page": "none",
