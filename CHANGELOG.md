@@ -2,7 +2,7 @@
 
 ## 1.0.1
 
-- The page's top corners are rounded (10px) where it meets the sidebar and the tab bar; its foot stays square on the window's edge. Needs atomd 1.10.2.
+- The page's top-left corner is rounded (10px) where it meets the sidebar and the tab bar; the other corners stay square on the window's edges and the seams between panes. Needs atomd 1.10.2.
 
 ## 1.0.0
 
