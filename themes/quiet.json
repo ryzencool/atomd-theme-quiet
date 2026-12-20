@@ -1,5 +1,5 @@
 {
-  "atomdTheme": 2,
+  "atomdTheme": 3,
   "cssVars": {
     "theme": {
       "window-material": "sidebar",
@@ -13,7 +13,7 @@
       "tab-shape": "attached",
       "tab-radius": "10px",
       "tab-top": "8px",
-      "tab-flare": "12px",
+      "tab-flare": "10px",
       "page-inset": "0px",
       "page-radius": "0px",
       "pane-gap": "0px",
@@ -22,7 +22,12 @@
       "page-edge": "transparent",
       "shadow-page": "none",
       "radius": "0.5625rem",
-      "text-ui": "14px"
+      "text-ui": "14px",
+      "tab-active": "var(--surface-page)",
+      "tab-hover": "var(--hover)",
+      "tab-foreground": "var(--muted-foreground)",
+      "tab-active-foreground": "var(--foreground)",
+      "surface-page": "var(--background)"
     },
     "light": {
       "background": "#ffffff",
@@ -31,16 +36,10 @@
       "primary": "#3a85f7",
       "border": "color-mix(in srgb, #000000 8%, transparent)",
       "rule": "color-mix(in srgb, #000000 6%, transparent)",
-      "surface-page": "#ffffff",
-      "sidebar-selected": "color-mix(in srgb, #000000 7%, transparent)",
-      "sidebar-accent": "color-mix(in srgb, #000000 5%, transparent)",
       "hover": "color-mix(in srgb, #000000 5%, transparent)",
       "press": "color-mix(in srgb, #000000 9%, transparent)",
-      "selection": "color-mix(in srgb, #3a85f7 24%, transparent)",
-      "tab-active": "#ffffff",
-      "tab-hover": "color-mix(in srgb, #000000 5%, transparent)",
-      "tab-foreground": "#737477",
-      "tab-active-foreground": "#1f2225"
+      "selection": "color-mix(in srgb, var(--primary) 24%, transparent)",
+      "selected": "color-mix(in srgb, #000000 7%, transparent)"
     },
     "dark": {
       "background": "#1c1c1e",
@@ -49,16 +48,10 @@
       "primary": "#5d99f8",
       "border": "color-mix(in srgb, #ffffff 9%, transparent)",
       "rule": "color-mix(in srgb, #ffffff 7%, transparent)",
-      "surface-page": "#1c1c1e",
-      "sidebar-selected": "color-mix(in srgb, #ffffff 10%, transparent)",
-      "sidebar-accent": "color-mix(in srgb, #ffffff 6%, transparent)",
       "hover": "color-mix(in srgb, #ffffff 6%, transparent)",
       "press": "color-mix(in srgb, #ffffff 10%, transparent)",
-      "selection": "color-mix(in srgb, #5d99f8 30%, transparent)",
-      "tab-active": "#1c1c1e",
-      "tab-hover": "color-mix(in srgb, #ffffff 6%, transparent)",
-      "tab-foreground": "#9c9fa0",
-      "tab-active-foreground": "#f1f2f3"
+      "selection": "color-mix(in srgb, var(--primary) 30%, transparent)",
+      "selected": "color-mix(in srgb, #ffffff 10%, transparent)"
     }
   }
 }

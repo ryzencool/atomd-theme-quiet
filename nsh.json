@@ -1,8 +1,8 @@
 {
   "name": "Quiet theme",
   "id": "dev.atomd.plugin.theme-quiet",
-  "version": "1.0.1",
-  "build": 2,
+  "version": "1.1.0",
+  "build": 3,
   "entry": "App.tsx",
   "capabilities": {
     "host": []

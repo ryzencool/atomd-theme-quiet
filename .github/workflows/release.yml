@@ -39,7 +39,7 @@ jobs:
             [ "$GITHUB_REF_NAME" = "$m" ] || { echo "tag $GITHUB_REF_NAME ≠ manifest.json version $m"; exit 1; }
           fi
           for f in $(jq -r '.contributes.themes[].path' manifest.json); do
-            jq -e '.atomdTheme == 2' "$f" > /dev/null || { echo "$f is not an atomdTheme 2 file"; exit 1; }
+            jq -e '.atomdTheme == 3' "$f" > /dev/null || { echo "$f is not an atomdTheme 3 file"; exit 1; }
             grep -q "\"./$f?url\"" App.tsx || { echo "App.tsx must import ./$f?url"; exit 1; }
           done
 
