@@ -1,9 +1,17 @@
 {
   "id": "theme-quiet",
-  "name": "Quiet theme",
-  "version": "1.1.0",
+  "name": {
+    "en": "Quiet theme",
+    "zh-CN": "Quiet 主题",
+    "zh-TW": "Quiet 主題"
+  },
+  "version": "1.1.1",
   "minAtomdVersion": "1.13.1",
-  "description": "Quiet: no frames at all, the page fills the window edge to edge.",
+  "description": {
+    "en": "Quiet: no frames at all, the page fills the window edge to edge.",
+    "zh-CN": "安静：没有任何边框，页面铺满整个窗口。",
+    "zh-TW": "安靜：沒有任何邊框，頁面鋪滿整個視窗。"
+  },
   "author": "atomd",
   "api": 1,
   "contributes": {

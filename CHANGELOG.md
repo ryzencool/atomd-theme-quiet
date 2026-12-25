@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- Its name, description and README are in Chinese as well.
+
 ## 1.1.0
 
 - One set of colours for everything (theme contract 3): text, lines, hover and selection all come from the theme's own ink and paper, in light and dark alike.

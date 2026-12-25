@@ -1,5 +1,7 @@
 # Quiet for atomd
 
+[简体中文](README.zh-CN.md)
+
 Quiet: no frames at all, the page fills the window edge to edge.
 
 ![Quiet, light](previews/light.png)
